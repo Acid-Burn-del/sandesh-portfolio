@@ -1,6 +1,6 @@
 # Sandesh Bishokarma · Portfolio
 
-Visual and social designer in Hämeenlinna, Finland.
+Visual and social designer.
 
 Live: https://acid-burn-del.github.io/sandesh-portfolio/
 
